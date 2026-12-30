@@ -1,0 +1,4 @@
+interface:
+  display_name: "新消息 · Daily Brief & Tools"
+  short_description: "按你常用的语言整理近 24 小时要闻，附三个实用 GitHub 项目和可追溯的来源"
+  default_prompt: "用 $daily-brief-and-tools 按我平时的语言和兴趣生成今天的简报，包含三个 GitHub 项目。"
